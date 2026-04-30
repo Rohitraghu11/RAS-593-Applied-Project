@@ -1,0 +1,15 @@
+# ============================================================
+# Biped Turning Gait — Python Dependencies
+# ============================================================
+# Core scientific stack (required by both scripts)
+numpy>=1.24.0
+scipy>=1.10.0
+matplotlib>=3.7.0
+
+# ============================================================
+# Optional — Hardware only (ex9_BipedTuning.py)
+# ============================================================
+# Uncomment the line below if running on real Dynamixel servos.
+# Not needed for simulation / plotting mode.
+#
+# dynamixel-sdk>=3.7.31
